@@ -1,0 +1,1 @@
+![image](https://github.com/chaenkova/cooperation/assets/29508193/81bf4551-e50b-4612-a81f-aab97b771c05)
